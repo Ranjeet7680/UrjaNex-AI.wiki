@@ -5,7 +5,7 @@
 Welcome to the official engineering wiki for **UrjaNex-AI** — an enterprise AI-powered smart energy management, electricity bill prediction, anomaly triage, and DISCOM grid intelligence platform built with full support for the **Odisha Energy Innovation Hackathon 2027 (Problem S2: Smart Meter Data Analytics for Consumer Insights)**.
 
 > [!NOTE]
-> Explore the **[Live UrjaNex Website](https://ranjeet7680.github.io/UrjaNex-AI/)**, browse all **25 technical Wiki pages** via the right-hand sidebar, or inspect **[GHCR Container Packages](https://github.com/users/Ranjeet7680/packages?repo_name=UrjaNex-AI)**.
+> Launch **[UrjaNex AI — Intelligence for Every Watt (Vercel App)](https://urjanex-ai.vercel.app/)**, explore the **[Docs Website](https://ranjeet7680.github.io/UrjaNex-AI/)**, browse all **25 technical Wiki pages** via the right-hand sidebar, or inspect **[GHCR Container Packages](https://github.com/users/Ranjeet7680/packages?repo_name=UrjaNex-AI)**.
 
 ---
 

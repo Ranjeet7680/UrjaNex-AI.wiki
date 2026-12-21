@@ -1,5 +1,5 @@
 ### [UrjaNex-AI Wiki Home](Home)
-[Live Website](https://ranjeet7680.github.io/UrjaNex-AI/) · [Repo](https://github.com/Ranjeet7680/UrjaNex-AI) · [Packages](https://github.com/users/Ranjeet7680/packages?repo_name=UrjaNex-AI)
+[Live App](https://urjanex-ai.vercel.app/) · [Docs Site](https://ranjeet7680.github.io/UrjaNex-AI/) · [Repo](https://github.com/Ranjeet7680/UrjaNex-AI) · [Packages](https://github.com/users/Ranjeet7680/packages?repo_name=UrjaNex-AI)
 
 **Platform & Architecture**
 - [01. Overview & Vision](01-Overview-and-Vision)
