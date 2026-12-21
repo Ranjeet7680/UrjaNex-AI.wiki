@@ -5,7 +5,7 @@
 Welcome to the official engineering wiki for **UrjaNex-AI** — an enterprise AI-powered smart energy management, electricity bill prediction, anomaly triage, and DISCOM grid intelligence platform built with full support for the **Odisha Energy Innovation Hackathon 2027 (Problem S2: Smart Meter Data Analytics for Consumer Insights)**.
 
 > [!NOTE]
-> Use the right-hand **Wiki Sidebar** to browse all **20 technical documentation sections**, or jump directly using the directory below.
+> Explore the **[Live UrjaNex Website](https://ranjeet7680.github.io/UrjaNex-AI/)**, browse all **25 technical Wiki pages** via the right-hand sidebar, or inspect **[GHCR Container Packages](https://github.com/users/Ranjeet7680/packages?repo_name=UrjaNex-AI)**.
 
 ---
 
@@ -22,7 +22,7 @@ Welcome to the official engineering wiki for **UrjaNex-AI** — an enterprise AI
 
 ---
 
-## 20-Section Wiki Directory
+## 25-Section Wiki Directory
 
 ### Platform & Architecture
 1. [01. Overview & Product Vision](01-Overview-and-Vision)
@@ -49,3 +49,10 @@ Welcome to the official engineering wiki for **UrjaNex-AI** — an enterprise AI
 18. [18. Official October 2026 Prediction Pipeline](18-Official-October-2026-Prediction-Pipeline)
 19. [19. Backend REST, WebSocket & SSE Reference](19-Backend-API-and-Realtime-Reference)
 20. [20. Security, NDA Compliance & Cloud Deployment](20-Security-NDA-Compliance-and-Cloud-Deployment)
+
+### Guides, Voice AI & Operations (Extra Pages)
+21. [21. Troubleshooting & FAQ](21-Troubleshooting-and-FAQ)
+22. [22. Testing & CI/CD Guide](22-Testing-and-CI-CD-Guide)
+23. [23. Container Registry & Docker Guide](23-Container-Registry-and-Docker-Guide)
+24. [24. Voice AI & Multilingual Setup](24-Voice-AI-Multilingual-Setup)
+25. [25. Contributing, Changelog & Roadmap](25-Contributing-Changelog-and-Roadmap)

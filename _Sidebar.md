@@ -1,4 +1,5 @@
 ### [UrjaNex-AI Wiki Home](Home)
+[Live Website](https://ranjeet7680.github.io/UrjaNex-AI/) · [Repo](https://github.com/Ranjeet7680/UrjaNex-AI) · [Packages](https://github.com/users/Ranjeet7680/packages?repo_name=UrjaNex-AI)
 
 **Platform & Architecture**
 - [01. Overview & Vision](01-Overview-and-Vision)
@@ -25,3 +26,10 @@
 - [18. Oct 2026 Prediction Script](18-Official-October-2026-Prediction-Pipeline)
 - [19. API & Realtime Reference](19-Backend-API-and-Realtime-Reference)
 - [20. Security, NDA & Cloud](20-Security-NDA-Compliance-and-Cloud-Deployment)
+
+**Guides & Extra Pages**
+- [21. Troubleshooting & FAQ](21-Troubleshooting-and-FAQ)
+- [22. Testing & CI/CD Guide](22-Testing-and-CI-CD-Guide)
+- [23. Container & Docker Guide](23-Container-Registry-and-Docker-Guide)
+- [24. Voice AI & Multilingual](24-Voice-AI-Multilingual-Setup)
+- [25. Changelog & Roadmap](25-Contributing-Changelog-and-Roadmap)
